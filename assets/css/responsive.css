@@ -1,0 +1,296 @@
+/* 
+========================================================================
+   SYLORA RESORT & SANCTUARY - RESPONSIVE STYLES
+========================================================================
+*/
+
+/* 1. WIDESCREEN & DESKTOP ADJUSTMENTS (min-width: 1200px) */
+@media screen and (min-width: 1200px) {
+    .container {
+        padding: 0 4rem;
+    }
+}
+
+/* 2. LAPTOPS & SMALL DESKTOPS (max-width: 1024px) */
+@media screen and (max-width: 1024px) {
+    html {
+        font-size: 15px;
+    }
+
+    .section-padding {
+        padding: 6rem 0;
+    }
+
+    .nav-menu {
+        gap: 1.5rem;
+    }
+
+    .hero-title {
+        font-size: 3.5rem;
+    }
+
+    .booking-widget-container {
+        position: relative;
+        bottom: 0;
+        transform: none;
+        left: 0;
+        width: 100%;
+        margin-top: -3rem;
+        padding: 0 2rem;
+    }
+
+    .booking-widget {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.25rem;
+        padding: 1.75rem;
+    }
+
+    .booking-field {
+        border-right: none;
+        padding-right: 0;
+        border-bottom: 1px solid rgba(45, 90, 74, 0.08);
+        padding-bottom: 0.75rem;
+    }
+
+    .booking-btn {
+        grid-column: span 2;
+        width: 100%;
+        margin-top: 0.5rem;
+    }
+
+    .philosophy-section {
+        padding-top: 6rem;
+    }
+
+    .rooms-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    .split-row {
+        gap: 3.5rem;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 3rem;
+    }
+}
+
+/* 3. TABLETS (max-width: 768px) */
+@media screen and (max-width: 768px) {
+    .mobile-toggle {
+        display: flex;
+    }
+
+    .nav-menu {
+        display: none;
+    }
+
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .rooms-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .split-row, 
+    .split-row.reverse {
+        flex-direction: column;
+        gap: 2rem;
+        margin-bottom: 5rem;
+    }
+
+    .split-media-wrap,
+    .split-content {
+        flex: none;
+        width: 100%;
+    }
+
+    .split-image {
+        aspect-ratio: 16 / 9;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat-item {
+        border-bottom: 1px solid rgba(45, 90, 74, 0.05);
+    }
+
+    .stat-item:nth-child(2) {
+        border-right: none;
+    }
+
+    .stat-item:nth-child(3),
+    .stat-item:nth-child(4) {
+        border-bottom: none;
+        padding-top: 3rem;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .gallery-item.landscape {
+        grid-column: span 2;
+        aspect-ratio: 16 / 10;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 4rem;
+    }
+
+    .form-container {
+        padding: 2.5rem;
+    }
+
+    .modal-body {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        padding: 2rem;
+    }
+
+    .modal-booking-col {
+        padding: 1.5rem;
+    }
+
+    .lightbox-arrow {
+        font-size: 2rem;
+    }
+
+    .lightbox-prev {
+        left: -40px;
+    }
+
+    .lightbox-next {
+        right: -40px;
+    }
+}
+
+/* 4. SMARTPHONES & PORTRAIT MODES (max-width: 480px) */
+@media screen and (max-width: 480px) {
+    html {
+        font-size: 14px;
+    }
+
+    .container {
+        padding: 0 1.5rem;
+    }
+
+    .section-title {
+        font-size: 2.25rem;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .booking-widget-container {
+        padding: 0 1.5rem;
+    }
+
+    .booking-widget {
+        grid-template-columns: 1fr;
+        padding: 1.5rem;
+    }
+
+    .booking-btn {
+        grid-column: span 1;
+    }
+
+    .philosophy-quote {
+        font-size: 1.65rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-item {
+        border-right: none;
+        border-bottom: 1px solid rgba(45, 90, 74, 0.05);
+        padding: 2.5rem 0;
+    }
+
+    .stat-item:last-child {
+        border-bottom: none;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item.landscape {
+        grid-column: span 1;
+        aspect-ratio: 1 / 1;
+    }
+
+    .form-group-row {
+        grid-template-columns: 1fr;
+        gap: 1.8rem;
+    }
+
+    .form-container {
+        padding: 2rem 1.5rem;
+    }
+
+    .modal-hero {
+        height: 250px;
+    }
+
+    .modal-title-info {
+        left: 1.5rem;
+        bottom: 1.5rem;
+    }
+
+    .modal-title {
+        font-size: 1.75rem;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+
+    .footer-bottom-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1.5rem 2rem;
+    }
+
+    .whatsapp-chat-box {
+        width: 290px;
+        right: -10px;
+    }
+
+    .lightbox-content-wrap {
+        max-width: 95%;
+    }
+
+    .lightbox-arrow {
+        display: none; /* Hide arrow navigation on mobile touch devices */
+    }
+}

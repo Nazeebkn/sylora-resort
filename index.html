@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Sylora, a cliffside luxury eco-sanctuary in Uluwatu, Bali. Indulge in private infinity pool villas, organic dining, beachfront suites and holistic wellness spa.">
+    <title>Sylora Resort & Sanctuary | Luxury Eco-Resort Bali</title>
+    <link rel="icon" type="image/png" href="assets/images/gallery/wellness_spa.png">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body id="home-page">
+
+    <!-- Reusable Navbar Insertion Point -->
+    <div id="navbar-placeholder"></div>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero">
+            <img src="assets/images/hero/hero_background.png" alt="Sylora Luxury Cliffside Infinity Pool" class="hero-bg-image">
+            <div class="hero-overlay"></div>
+            
+            <div class="container hero-content">
+                <span class="hero-subtitle reveal fade-bottom">A Sanctuary for the Senses</span>
+                <h1 class="hero-title reveal fade-bottom delay-100">Where Nature Meets Refined Luxury</h1>
+                <p class="hero-description reveal fade-bottom delay-200">
+                    Perched on the majestic cliffs of Pecatu, Bali, Sylora is an organic eco-resort crafted for those who seek absolute peace, sustainable elegance, and deep natural connection.
+                </p>
+                <div class="reveal fade-bottom delay-300">
+                    <a href="rooms.html" class="btn btn-accent">Explore Accommodations</a>
+                </div>
+            </div>
+
+            <!-- Floating Quick Booking Bar -->
+            <div class="booking-widget-container reveal fade-bottom delay-400">
+                <form class="booking-widget" id="horizontal-booking-bar">
+                    <div class="booking-field">
+                        <label for="checkin">Check In</label>
+                        <input type="date" id="checkin" required>
+                    </div>
+                    <div class="booking-field">
+                        <label for="checkout">Check Out</label>
+                        <input type="date" id="checkout" required>
+                    </div>
+                    <div class="booking-field">
+                        <label for="guests">Guests</label>
+                        <select id="guests">
+                            <option value="1">1 Guest</option>
+                            <option value="2" selected>2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                        </select>
+                    </div>
+                    <div class="booking-field">
+                        <label>Availability</label>
+                        <div style="font-size: 0.95rem; font-weight: 500; color: var(--color-primary); padding-top: 0.25rem;">Best Rate Guarantee</div>
+                    </div>
+                    <button type="submit" class="btn btn-primary booking-btn">Check Rates</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Philosophy Section -->
+        <section class="section-padding philosophy-section text-center">
+            <div class="container philosophy-content reveal fade-bottom">
+                <span class="section-tag">Sanctuary Philosophy</span>
+                <blockquote class="philosophy-quote">
+                    "Luxury is not about abundance; it is about the poetry of space, the purity of materials, and the silent rhythm of nature."
+                </blockquote>
+                <p class="philosophy-author">Architectural Visionary, Sylora Bali</p>
+                <div class="philosophy-divider"></div>
+            </div>
+        </section>
+
+        <!-- Featured Accommodations -->
+        <section class="section-padding featured-rooms">
+            <div class="container">
+                <div class="section-title-wrap text-center reveal fade-bottom">
+                    <span class="section-tag">Luxurious Stays</span>
+                    <h2 class="section-title">Signature Pavilions & Suites</h2>
+                    <p class="section-subtitle center-subtitle">Discover raw Balinese organic architecture married with contemporary minimalist interiors.</p>
+                </div>
+
+                <div class="rooms-grid">
+                    <!-- Room 1 -->
+                    <article class="room-card reveal fade-bottom">
+                        <div class="room-card-image-wrap">
+                            <img src="assets/images/rooms/room_garden_villa.png" alt="Garden Jungle Villa" class="room-card-image">
+                            <div class="room-card-price-tag">From <span>$550</span> / night</div>
+                        </div>
+                        <div class="room-card-details">
+                            <h3 class="room-card-title">Garden Jungle Villa</h3>
+                            <p class="room-card-description">
+                                A private sanctuary enclosed in lush tropical jungle, featuring a plunge pool and outdoor stone shower.
+                            </p>
+                            <ul class="room-card-specs">
+                                <li>
+                                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+                                    <span>140 m²</span>
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                                    <span>2 Guests</span>
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                                    <span>Jungle View</span>
+                                </li>
+                            </ul>
+                            <a href="rooms.html" class="btn btn-outline" style="width: 100%;">View Accommodations</a>
+                        </div>
+                    </article>
+
+                    <!-- Room 2 -->
+                    <article class="room-card reveal fade-bottom delay-100">
+                        <div class="room-card-image-wrap">
+                            <img src="assets/images/rooms/room_ocean_suite.png" alt="Ocean Beachfront Suite" class="room-card-image">
+                            <div class="room-card-price-tag">From <span>$780</span> / night</div>
+                        </div>
+                        <div class="room-card-details">
+                            <h3 class="room-card-title">Ocean Beachfront Suite</h3>
+                            <p class="room-card-description">
+                                Wake up to panoramic sea views with floor-to-ceiling glass screens that retract to direct beach access.
+                            </p>
+                            <ul class="room-card-specs">
+                                <li>
+                                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+                                    <span>180 m²</span>
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                                    <span>2 Guests</span>
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                                    <span>Ocean Front</span>
+                                </li>
+                            </ul>
+                            <a href="rooms.html" class="btn btn-outline" style="width: 100%;">View Accommodations</a>
+                        </div>
+                    </article>
+
+                    <!-- Room 3 -->
+                    <article class="room-card reveal fade-bottom delay-200">
+                        <div class="room-card-image-wrap">
+                            <img src="assets/images/rooms/room_penthouse.png" alt="Sylora Cliffside Penthouse" class="room-card-image">
+                            <div class="room-card-price-tag">From <span>$1250</span> / night</div>
+                        </div>
+                        <div class="room-card-details">
+                            <h3 class="room-card-title">Sylora Cliffside Penthouse</h3>
+                            <p class="room-card-description">
+                                Suspended high above the ocean with a 15-meter private glass infinity pool and dedicated 24/7 personal butler.
+                            </p>
+                            <ul class="room-card-specs">
+                                <li>
+                                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+                                    <span>320 m²</span>
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                                    <span>4 Guests</span>
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                                    <span>360° Ocean View</span>
+                                </li>
+                            </ul>
+                            <a href="rooms.html" class="btn btn-outline" style="width: 100%;">View Accommodations</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Culinary & Wellness Split Showcase -->
+        <section class="section-padding split-features">
+            <div class="container">
+                <!-- Row 1: Wellness -->
+                <div class="split-row reveal fade-bottom">
+                    <div class="split-media-wrap">
+                        <img src="assets/images/gallery/wellness_spa.png" alt="Sylora Wellness Spa Sanctuary" class="split-image">
+                    </div>
+                    <div class="split-content">
+                        <span class="section-tag">Holistic Wellness</span>
+                        <h2 class="split-title">The Spa & Healing Sanctuary</h2>
+                        <p class="split-description">
+                            Reconnect mind, body, and spirit at our cliffside wellness sanctuary. Inspired by ancient Balinese medicine, our therapists utilize house-pressed oils, wild jungle herbs, and volcanic stones to cultivate restoration. Enjoy yoga pavilions suspended over valleys and stone baths bathed in candlelight.
+                        </p>
+                        <a href="about.html" class="btn btn-outline">Explore Wellness</a>
+                    </div>
+                </div>
+
+                <!-- Row 2: Culinary -->
+                <div class="split-row reverse reveal fade-bottom">
+                    <div class="split-media-wrap">
+                        <img src="assets/images/gallery/dining_beach.png" alt="Sylora Organic Beach Dining" class="split-image">
+                    </div>
+                    <div class="split-content">
+                        <span class="section-tag">Gastronomy</span>
+                        <h2 class="split-title">Organic, Soil-to-Table Dining</h2>
+                        <p class="split-description">
+                            At Sylora, culinary excellence is grounded in nourishment. Our executive chefs harvest ingredients daily from our private permaculture farms and Pecatu fishing boats. Dine on organic, oceanfront menus, sample plant-based creations at Raw Sanctuary, or request a bespoke candlelit dining setup right on the sands.
+                        </p>
+                        <a href="about.html" class="btn btn-outline">Explore Dining</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Carousel -->
+        <section class="section-padding testimonials-section" id="testimonials-container-box">
+            <div class="container">
+                <div class="section-title-wrap text-center reveal fade-bottom">
+                    <span class="section-tag" style="color: var(--color-accent);">Guest Stories</span>
+                    <h2 class="section-title" style="color: var(--color-white);">Echoes of Peace</h2>
+                </div>
+
+                <div class="testimonials-wrapper reveal fade-bottom">
+                    <div style="overflow: hidden;">
+                        <div class="testimonial-slider" id="testimonial-slider-track">
+                            <!-- Slide 1 -->
+                            <div class="testimonial-slide active">
+                                <span class="testimonial-quote-icon">“</span>
+                                <p class="testimonial-quote">
+                                    "Sylora is a rare masterpiece. The integration with Balinese jungle cliffs is so natural you feel part of the environment. Waking up in the Ocean suite to absolute stillness was spiritually healing."
+                                </p>
+                                <span class="testimonial-author">Lady Charlotte, London</span>
+                            </div>
+                            <!-- Slide 2 -->
+                            <div class="testimonial-slide">
+                                <span class="testimonial-quote-icon">“</span>
+                                <p class="testimonial-quote">
+                                    "Minimal, pure, and premium. The private butler service was incredibly intuitive, anticipating our needs without ever feeling intrusive. We will make this sanctuary our annual refuge."
+                                </p>
+                                <span class="testimonial-author">Dr. Kenji Sato, Tokyo</span>
+                            </div>
+                            <!-- Slide 3 -->
+                            <div class="testimonial-slide">
+                                <span class="testimonial-quote-icon">“</span>
+                                <p class="testimonial-quote">
+                                    "An exceptional commitment to sustainability without sacrificing a single detail of high luxury. The soil-to-table dining overlooking Uluwatu's cliffs was unforgettable."
+                                </p>
+                                <span class="testimonial-author">The Reynolds Family, New York</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slider Dots -->
+                    <div class="testimonial-dots" id="carousel-dots"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Reusable Footer Insertion Point -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Reusable WhatsApp Button Insertion Point -->
+    <div id="whatsapp-placeholder"></div>
+
+    <!-- Javascript Script -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "sylora",
+  "version": "1.0.0",
+  "description": "Sylora Luxury Resort static website",
+  "scripts": {
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

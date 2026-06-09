@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Immerse yourself in the visual splendor of Sylora Resort & Sanctuary. View photos of our cliffside pools, villas, organic dining, and spa treatments.">
+    <title>Visual Gallery | Sylora Resort & Sanctuary Bali</title>
+    <link rel="icon" type="image/png" href="assets/images/gallery/wellness_spa.png">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body id="gallery-page">
+
+    <!-- Navbar Insertion Point -->
+    <div id="navbar-placeholder"></div>
+
+    <!-- Page Header Banner -->
+    <header class="page-header">
+        <img src="assets/images/gallery/dining_beach.png" alt="Sylora Beach Dining Backdrop" class="page-header-bg">
+        <div class="hero-overlay"></div>
+        <div class="container page-header-content">
+            <h1 class="page-header-title reveal fade-bottom">Visual Gallery</h1>
+            <nav class="breadcrumbs reveal fade-bottom delay-100">
+                <a href="index.html">Home</a><span>&bull;</span><span>Gallery</span>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Gallery Catalog -->
+    <section class="section-padding gallery-catalog-section">
+        <div class="container">
+            <!-- Filter Tabs -->
+            <div class="catalog-tabs reveal fade-bottom">
+                <button class="catalog-tab active" data-filter="all">All Photos</button>
+                <button class="catalog-tab" data-filter="design">Design</button>
+                <button class="catalog-tab" data-filter="rooms">Rooms</button>
+                <button class="catalog-tab" data-filter="culinary">Culinary</button>
+                <button class="catalog-tab" data-filter="wellness">Wellness</button>
+            </div>
+
+            <!-- Gallery Grid (Masonry-like layout) -->
+            <div class="gallery-grid">
+                <!-- Item 1: Design Landscape -->
+                <div class="gallery-item landscape reveal fade-bottom" data-category="design">
+                    <img src="assets/images/hero/hero_background.png" alt="Cliffside Infinity Pool" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-item-tag">Design & Spaces</span>
+                        <h3 class="gallery-item-title">Cliffside Infinity Pool</h3>
+                    </div>
+                </div>
+
+                <!-- Item 2: Rooms Portrait -->
+                <div class="gallery-item reveal fade-bottom delay-100" data-category="rooms">
+                    <img src="assets/images/rooms/room_garden_villa.png" alt="Garden Jungle Villa" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-item-tag">Accommodations</span>
+                        <h3 class="gallery-item-title">Garden Jungle Villa</h3>
+                    </div>
+                </div>
+
+                <!-- Item 3: Rooms Portrait -->
+                <div class="gallery-item reveal fade-bottom delay-200" data-category="rooms">
+                    <img src="assets/images/rooms/room_ocean_suite.png" alt="Ocean Beachfront Suite" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-item-tag">Accommodations</span>
+                        <h3 class="gallery-item-title">Ocean Beachfront Suite</h3>
+                    </div>
+                </div>
+
+                <!-- Item 4: Wellness Portrait -->
+                <div class="gallery-item reveal fade-bottom" data-category="wellness">
+                    <img src="assets/images/gallery/wellness_spa.png" alt="Stone Healing Spa" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-item-tag">Wellness</span>
+                        <h3 class="gallery-item-title">Stone Healing Spa</h3>
+                    </div>
+                </div>
+
+                <!-- Item 5: Rooms Landscape -->
+                <div class="gallery-item landscape reveal fade-bottom delay-100" data-category="rooms">
+                    <img src="assets/images/rooms/room_penthouse.png" alt="Cliffside Penthouse Pool" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-item-tag">Accommodations</span>
+                        <h3 class="gallery-item-title">Cliffside Penthouse Pool</h3>
+                    </div>
+                </div>
+
+                <!-- Item 6: Culinary Portrait -->
+                <div class="gallery-item reveal fade-bottom delay-200" data-category="culinary">
+                    <img src="assets/images/gallery/dining_beach.png" alt="Organic Dinner Pergola" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-item-tag">Culinary</span>
+                        <h3 class="gallery-item-title">Organic Dinner Pergola</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fullscreen Lightbox Modal Overlay -->
+    <div class="lightbox" id="gallery-lightbox">
+        <div class="lightbox-content-wrap">
+            <span class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">&times;</span>
+            <span class="lightbox-arrow lightbox-prev" id="lightbox-prev" aria-label="Previous Image">&#10216;</span>
+            <img src="" alt="Active Gallery View" class="lightbox-img" id="lightbox-img">
+            <span class="lightbox-arrow lightbox-next" id="lightbox-next" aria-label="Next Image">&#10217;</span>
+            <div class="lightbox-caption" id="lightbox-caption">Image Caption</div>
+        </div>
+    </div>
+
+    <!-- Footer Insertion Point -->
+    <div id="footer-placeholder"></div>
+
+    <!-- WhatsApp Button Insertion Point -->
+    <div id="whatsapp-placeholder"></div>
+
+    <!-- JavaScript Script -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
